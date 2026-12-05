@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37614.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Iterations", "MetodsPr6\Iterations.csproj", "{B252F04E-B719-4475-B18C-596B4E67D097}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Zeidel", "Zeidel\Zeidel.csproj", "{F8D01CAA-7674-4F45-A8E3-421CC8320405}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B252F04E-B719-4475-B18C-596B4E67D097}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B252F04E-B719-4475-B18C-596B4E67D097}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B252F04E-B719-4475-B18C-596B4E67D097}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B252F04E-B719-4475-B18C-596B4E67D097}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F8D01CAA-7674-4F45-A8E3-421CC8320405}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F8D01CAA-7674-4F45-A8E3-421CC8320405}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F8D01CAA-7674-4F45-A8E3-421CC8320405}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F8D01CAA-7674-4F45-A8E3-421CC8320405}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {18A13FE3-0AF1-49EF-9104-7BFEFE529403}
+	EndGlobalSection
+EndGlobal
